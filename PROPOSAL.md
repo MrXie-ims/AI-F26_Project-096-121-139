@@ -4,7 +4,7 @@
 
 | Name | Roll Number | GitHub |
 | --- | --- | --- |
-| Pending (Unresponsive) | 24014119-096 | https://github.com/salmansajid727-dotcom |
+| Salman Sajid | 24014119-096 | https://github.com/salmansajid727-dotcom |
 | Hassan Iqbal | 24014119-121 | https://github.com/MrXie-ims |
 | Subhan Minhas | 24014119-139 | https://github.com/SubhanAli-SOC |
 
