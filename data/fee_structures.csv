@@ -1,0 +1,4 @@
+class_name,fee_head,monthly_amount,due_day,is_active
+Four,Monthly Tuition,5000,10,True
+Five,Monthly Tuition,3000,10,True
+Eight,Monthly Tuition,2500,10,True
